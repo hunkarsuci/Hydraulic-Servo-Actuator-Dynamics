@@ -33,3 +33,5 @@ The GitHub Actions [workflow](.github/workflows/python-app.yml) runs the reposit
 ## Scope
 
 This is a control-system teaching model. It has no flight-envelope scheduling, sensor model, closed-loop aircraft integration, or hardware validation. See [`actuator_model.py`](actuator_model.py), [`simulation.py`](simulation.py), and [`animate_actuator.py`](animate_actuator.py) for the model and experiments. Licensed under [MIT](LICENSE).
+
+Run `python evaluate_response.py` for step rise time and overshoot, sinusoidal peak-to-peak amplitude ratios, and position-limit release on reversal. These are nonlinear simulated response measurements, not a hardware frequency-response identification.
